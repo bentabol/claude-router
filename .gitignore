@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# --- Secrets / local config ---
+.env
+*.env.local
+
+# --- Vector stores / indexes (never commit real or generated indexes) ---
+chroma_data/
+chroma_db/
+*.sqlite3
+
+# --- Logs (may contain real prompts/responses) ---
+logs/
+*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
